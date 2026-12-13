@@ -6,8 +6,7 @@
 This lab compares two clustering algorithms, K-Means and K-Medoids, on the Wine dataset from scikit-learn (178 wines, 13 chemical features, 3 real classes). The features are standardized with z-score normalization, both algorithms are run with k = 3, and the clusters are judged with the Silhouette Score (how well-defined the clusters are) and the Adjusted Rand Index (how closely the clusters match the real classes). The results are shown side by side on a 2D PCA projection, with the centroids and medoids marked.
 
 ## Repository Contents
-- `Lab3_Assignment_Anuj_Shrestha.ipynb` – the full notebook, with all outputs
-- `Lab3_Assignment_Anuj_Shrestha.docx` – the written report with step-by-step code, outputs and findings
+- `notebooks_MSCS_634_Lab_3_Lab3_Assignment_Anuj_Shrestha.ipynb` – the full notebook, with all outputs
 - `kmeans_vs_kmedoids.png` – the side-by-side cluster plot from the notebook
 - `README.md` – this summary
 
